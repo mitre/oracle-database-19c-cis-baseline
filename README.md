@@ -1,6 +1,6 @@
-## Oracle 19c CIS Automated Compliance Validation Profile
+## CIS Oracle Database 19c Benchmark v1.0.0
 
-InSpec profile to validate the secure configuration of Oracle Database 19c against the Oracle Database 19c Benchmark version 1.0.0 [CIS](https://www.cisecurity.org/cis-benchmarks/)
+InSpec profile with tests mapped to the [CIS Oracle Database 19c Benchmark v1.0.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Oracle 19c CIS Benchmark Overview
 
@@ -8,7 +8,7 @@ The <b>CIS Oracle Database 19c Benchmark</b>(https://www.cisecurity.org/cis-benc
 
 For more information see [CIS Benchmarks FAQ](https://www.cisecurity.org/cis-benchmarks/cis-benchmarks-faq)
 
-This InSpec profile automates the validation of Oracle Database 19c against the equivalent CIS Benchmark.
+This InSpec profile automates the tests mapped to the equivalent CIS Benchmark. It does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started
 
